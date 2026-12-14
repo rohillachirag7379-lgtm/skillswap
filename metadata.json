@@ -1,0 +1,6 @@
+{
+  "name": "SkillSwap — Grand Line Peer Skill Exchange",
+  "description": "Peer-to-peer time-credit skill marketplace with live ledger reconciliation, 2-hour floor refund rules, Onigashima clash storm atmosphere, and Roll No 2601010012 verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
